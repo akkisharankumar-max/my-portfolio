@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sharankumar N Akki — developer, engineering student and technology enthusiast.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Sharankumar N Akki | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <a class="brand" href="#home" aria-label="Sharankumar home"><span class="brand-mark">S</span><span>Sharankumar<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link nav-cta">Contact me <span>↗</span></a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">☼</button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> AVAILABLE FOR LEARNING & COLLABORATION</div>
+          <p class="hello">Hello, I'm</p>
+          <h1>Sharankumar<br><span class="gradient-text">N Akki.</span></h1>
+          <h2 class="hero-role">I'm a <span id="typing-text">Full Stack Developer</span><span class="cursor">|</span></h2>
+          <p class="hero-description">I enjoy building useful digital experiences, exploring technology and turning ideas into practical projects.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button secondary" href="#contact">Let's talk</a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <span class="location">📍 India</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Decorative portfolio illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div>
+            <pre><span class="code-purple">const</span> <span class="code-blue">developer</span> = {
+  name: <span class="code-green">"Sharankumar"</span>,
+  passion: <span class="code-green">"Building"</span>,
+  learning: <span class="code-green">"Every day"</span>,
+  focus: [<span class="code-green">"Web"</span>, <span class="code-green">"Technology"</span>]
+};
+
+<span class="code-blue">developer</span>.<span class="code-yellow">create</span>();<span class="blink">_</span></pre>
+          </div>
+          <div class="float-chip chip-one">✦ Creative thinker</div>
+          <div class="float-chip chip-two">{"</>"} Code & build</div>
+          <div class="hero-glow"></div>
+        </div>
+        <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-label">01 / ABOUT ME</div>
+        <div class="section-heading-row"><h2>A little about <span class="gradient-text">me.</span></h2><p>Curiosity is where every great idea begins.</p></div>
+        <div class="about-grid">
+          <div class="about-card about-main"><span class="card-icon">✳</span><h3>Learning by building</h3><p>I'm Sharankumar N Akki, an engineering student interested in software development and emerging technologies. I like understanding how things work and applying what I learn through hands-on projects.</p><p>My goal is to keep improving, solve meaningful problems and create technology that makes everyday life easier.</p></div>
+          <div class="about-card stat-card"><span class="stat-number">01</span><h3>Stay curious</h3><p>Always exploring new tools and ideas.</p></div>
+          <div class="about-card stat-card"><span class="stat-number">02</span><h3>Build with purpose</h3><p>Turning classroom concepts into practical work.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-label">02 / WHAT I WORK WITH</div>
+        <div class="section-heading-row"><h2>Skills & <span class="gradient-text">interests.</span></h2><p>A growing toolkit, one project at a time.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web development</h3><p>HTML · CSS · JavaScript</p><div class="skill-line"><span style="width:78%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Programming</h3><p>C · JavaScript · Node.js</p><div class="skill-line"><span style="width:65%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon">◈</div><h3>Electronics & IoT</h3><p>ESP32 · Sensors · Circuits</p><div class="skill-line"><span style="width:72%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon">✧</div><h3>Creative problem solving</h3><p>Design thinking · Prototyping</p><div class="skill-line"><span style="width:82%"></span></div></article>
+        </div>
+        <p class="small-note">Skill levels are illustrative. Update them as your experience grows.</p>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-label">03 / SELECTED WORK</div>
+        <div class="section-heading-row"><h2>Things I've <span class="gradient-text">built.</span></h2><p>Ideas become real through experimentation.</p></div>
+        <div class="projects-grid">
+          <article class="project-card project-feature"><div class="project-visual irrigation-visual"><div class="plant">🌱</div><div class="soil-line"></div><div class="water-drop">💧</div><div class="sensor-label">SOIL MOISTURE / LIVE</div></div><div class="project-content"><div class="project-meta">IOT · SMART SYSTEM</div><h3>Smart Irrigation System</h3><p>A sensor-based concept that monitors soil moisture and helps automate water supply for plants.</p><div class="tags"><span>ESP32</span><span>Soil sensor</span><span>Automation</span></div></div></article>
+          <article class="project-card"><div class="project-visual radio-visual"><div class="wave wave-a"></div><div class="wave wave-b"></div><div class="radio-icon">◉</div><span>AM / SIGNAL</span></div><div class="project-content"><div class="project-meta">ELECTRONICS · SIMULATION</div><h3>AM Radio System</h3><p>A simplified transmitter and receiver model explored through circuit simulation.</p><div class="tags"><span>Multisim</span><span>Electronics</span></div></div></article>
+          <article class="project-card"><div class="project-visual web-visual"><div class="browser-window"><div class="browser-bar">● ● ●</div><div class="browser-lines"><i></i><i></i><i></i><b></b></div></div><span>WEB / DESIGN</span></div><div class="project-content"><div class="project-meta">WEB DEVELOPMENT</div><h3>Personal Portfolio</h3><p>A responsive website to present my interests, learning journey and projects.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        </div>
+        <p class="small-note">Replace project descriptions or add links when your projects are published.</p>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-label">04 / GET IN TOUCH</div>
+        <div class="contact-panel">
+          <div class="contact-copy"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br><span class="gradient-text">something great.</span></h2><p>Have a question, an idea or an opportunity? Send me a message. I'd be happy to hear from you.</p><div class="contact-direct"><span>✉</span><div><small>EMAIL</small><a href="mailto:your-email@example.com">your-email@example.com</a></div></div></div>
+          <form class="contact-form" id="contact-form">
+            <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" maxlength="100" required>
+            <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" maxlength="254" required>
+            <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What is this about?" maxlength="150" required>
+            <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." maxlength="5000" required></textarea>
+            <button class="button primary submit-button" type="submit">Send message <span>↗</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">S</span><span>Sharankumar<span class="brand-dot">.</span></span></a><p>Designed with curiosity. Built with care.</p><span>© <span id="year"></span> Sharankumar N Akki</span></footer>
+  </div>
+</body>
+</html>
